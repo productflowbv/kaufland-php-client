@@ -22,6 +22,7 @@ use ProductFlow\KauflandPhpClient\Resources\Ticket;
 use ProductFlow\KauflandPhpClient\Resources\TicketMessage;
 use ProductFlow\KauflandPhpClient\Resources\Unit;
 use ProductFlow\KauflandPhpClient\Resources\VariantSuggestion;
+use ProductFlow\KauflandPhpClient\Resources\VolumeDiscount;
 use ProductFlow\KauflandPhpClient\Resources\Warehouse;
 
 /**
@@ -263,6 +264,15 @@ class Kaufland
     public function unit()
     {
         return new Unit($this->getConnection());
+    }
+
+    /**
+     * @return VolumeDiscount
+     * @throws Exceptions\KauflandNoCredentialsException
+     */
+    public function volumeDiscount()
+    {
+        return new VolumeDiscount($this->getConnection());
     }
 
     /**

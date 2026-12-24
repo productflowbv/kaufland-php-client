@@ -65,5 +65,6 @@ $order_lists = $kaufland->orderUnit()->list();
 | tickets             | :ballot_box_with_check:  |
 | warehouses          | :ballot_box_with_check:  |
 | units               | :white_check_mark:  |
+| volume-discounts    | :ballot_box_with_check:  |
 | info                | :white_check_mark:  |
 
